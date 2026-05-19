@@ -1,0 +1,24 @@
+# Cursor / IDE
+.cursor/
+
+# Web — dependencias hoisted en web/ (fuera de node_modules)
+web/*
+!web/package.json
+!web/package-lock.json
+!web/index.html
+!web/vite.config.ts
+!web/tsconfig.json
+!web/tsconfig.app.json
+!web/tsconfig.node.json
+!web/tailwind.config.js
+!web/postcss.config.js
+!web/.gitignore
+!web/src/
+!web/public/
+
+web/node_modules/
+web/.vite/
+web/.bin/
+web/stats.html
+web/.package-lock.json
+*.tsbuildinfo
